@@ -1,3 +1,5 @@
+![headerimage](header.png)
+
 # Newtown Creek Landsat Imagery Analysis
 
 Newtown Creek is a waterway that runs between Queens and Brooklyn at the East River. It was historically the site of the city's oil refining industry, as well as other heavy industrial activity. Over its history as an industrial waterway, the creek has become extremely polluted. It has been the site of many serious accidents and spills, including the Greenpoint Oil Spill. There are official remediation efforts planned within the next few years, but pilot and unofficial remediation has already begun occurring.
