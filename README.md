@@ -22,3 +22,6 @@ This notebook takes the downloaded and averaged Landsat rasters and clips them t
 
 ### 3_analysis.ipynb
 This notebook calculates, analyzes, and plots Landsat band values from the clipped Newtown Creek raster images.
+
+## Processed rasters
+The folder CreekRasters contains .tif files for all processed raster files for the full time frame. These raster files are yearly median images clipped to the extent of the creek. There is no raster file for 2012 due to data quality issues.
